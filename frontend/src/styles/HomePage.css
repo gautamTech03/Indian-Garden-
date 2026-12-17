@@ -1,0 +1,540 @@
+
+/* =========================================
+   INDIAN GARDEN - HOMEPAGE
+========================================= */
+
+.ig-home {
+  --ig-green: #294638;
+  --ig-green-light: #3d5b49;
+  --ig-cream: #faf8f2;
+  --ig-pink: #f0e2dc;
+  --ig-terracotta: #a77b61;
+  --ig-muted: #777b70;
+
+  background: var(--ig-cream);
+  color: var(--ig-green);
+  overflow: hidden;
+}
+
+.ig-home img {
+  display: block;
+  width: 100%;
+}
+
+/* =========================================
+   SHARED SECTION STYLING
+========================================= */
+
+.ig-section {
+  padding: 90px 7%;
+}
+
+.ig-section-heading {
+  text-align: center;
+  margin: 0 auto 45px;
+}
+
+.ig-eyebrow {
+  display: inline-block;
+  color: var(--ig-terracotta);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+}
+
+.ig-section-heading h2,
+.ig-new-arrivals h2,
+.ig-custom-section h2,
+.ig-newsletter h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(35px, 4vw, 52px);
+  font-weight: 400;
+  margin: 17px 0 12px;
+  line-height: 1.2;
+}
+
+.ig-section-heading p {
+  color: var(--ig-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.ig-hero {
+  min-height: 590px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+  padding: 65px 8%;
+}
+
+.ig-hero-content {
+  max-width: 520px;
+}
+
+.ig-hero h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(55px, 6vw, 82px);
+  font-weight: 400;
+  line-height: 1.08;
+  margin: 25px 0;
+}
+
+.ig-hero h1 span {
+  color: var(--ig-terracotta);
+  font-style: italic;
+}
+
+.ig-hero-content > p {
+  max-width: 410px;
+  color: var(--ig-muted);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+
+.ig-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 15px 25px;
+  background: var(--ig-green);
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  transition: 0.3s ease;
+}
+
+.ig-primary-btn:hover {
+  background: var(--ig-green-light);
+  transform: translateY(-3px);
+}
+
+.ig-hero-note {
+  margin-top: 30px;
+  font-size: 11px;
+  color: var(--ig-muted);
+  letter-spacing: 0.5px;
+}
+
+.ig-hero-image {
+  height: 475px;
+  overflow: hidden;
+  border-radius: 48% 48% 5px 5px;
+}
+
+.ig-hero-image img {
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =========================================
+   OCCASIONS
+========================================= */
+
+.ig-occasion-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.ig-occasion-card {
+  min-height: 205px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 25px 15px;
+  text-align: center;
+  background: #f0eee5;
+  border: 1px solid rgba(41, 70, 56, 0.08);
+  text-decoration: none;
+  color: var(--ig-green);
+  transition: 0.3s ease;
+}
+
+.ig-occasion-card:hover {
+  background: #e9e5d9;
+  transform: translateY(-5px);
+}
+
+.ig-occasion-card > span {
+  font-size: 33px;
+  margin-bottom: 12px;
+}
+
+.ig-occasion-card h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 400;
+  font-size: 22px;
+  margin: 5px 0;
+}
+
+.ig-occasion-card p {
+  color: var(--ig-terracotta);
+  font-size: 10px;
+  margin-top: 10px;
+}
+
+/* =========================================
+   OFFERS
+========================================= */
+
+.ig-offers {
+  background: #f0eee5;
+}
+
+/* =========================================
+   PRODUCT CARDS
+========================================= */
+
+.ig-product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.ig-product-card {
+  min-width: 0;
+  background: var(--ig-cream);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.ig-product-card:hover {
+  transform: translateY(-6px);
+}
+
+.ig-product-image {
+  height: 320px;
+  position: relative;
+  overflow: hidden;
+}
+
+.ig-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.ig-product-card:hover .ig-product-image img {
+  transform: scale(1.06);
+}
+
+.ig-product-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 8px 11px;
+  background: rgba(250, 248, 242, 0.78);
+  color: var(--ig-green);
+  font-size: 9px;
+  letter-spacing: 1px;
+  backdrop-filter: blur(5px);
+}
+
+.ig-product-info {
+  padding: 20px 18px;
+}
+
+.ig-product-info h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 21px;
+  font-weight: 400;
+  margin: 0 0 12px;
+}
+
+.ig-price {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.ig-price del {
+  color: #99958c;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.ig-add-cart {
+  display: inline-block;
+  margin-top: 17px;
+  padding-bottom: 5px;
+  color: var(--ig-green);
+  text-decoration: none;
+  font-size: 11px;
+  border-bottom: 1px solid var(--ig-terracotta);
+}
+
+/* =========================================
+   NEW ARRIVALS
+========================================= */
+
+.ig-new-arrivals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 65px;
+  padding: 100px 10%;
+}
+
+.ig-new-arrivals > div {
+  max-width: 450px;
+}
+
+.ig-new-arrivals h2 {
+  margin: 20px 0;
+}
+
+.ig-new-arrivals p {
+  color: var(--ig-muted);
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.ig-new-arrivals img {
+  height: 390px;
+  object-fit: cover;
+}
+
+/* =========================================
+   CUSTOM BOUQUET
+========================================= */
+
+.ig-custom-section {
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 8%;
+  text-align: center;
+  background:
+    linear-gradient(rgba(38, 63, 51, 0.78), rgba(38, 63, 51, 0.78)),
+    url('https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=1600&q=85')
+    center/cover;
+  color: white;
+}
+
+.ig-custom-section h2 {
+  margin: 20px 0;
+}
+
+.ig-custom-section p {
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.ig-custom-section .ig-primary-btn {
+  background: var(--ig-cream);
+  color: var(--ig-green);
+}
+
+.ig-custom-section .ig-primary-btn:hover {
+  background: white;
+}
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.ig-benefits-section {
+  background: #f0eee5;
+}
+
+.ig-benefits {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.ig-benefits > div {
+  padding: 25px 12px;
+}
+
+.ig-benefits > div > span {
+  font-size: 30px;
+}
+
+.ig-benefits h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20px;
+  font-weight: 400;
+  margin: 15px 0 8px;
+}
+
+.ig-benefits p {
+  color: var(--ig-muted);
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   NEWSLETTER
+========================================= */
+
+.ig-newsletter {
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.ig-newsletter p {
+  color: var(--ig-muted);
+  font-size: 13px;
+  margin: 15px 0 25px;
+}
+
+.ig-newsletter form {
+  display: flex;
+  justify-content: center;
+  max-width: 500px;
+  margin: auto;
+}
+
+.ig-newsletter input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #d9d5c9;
+  background: transparent;
+  outline: none;
+  color: var(--ig-green);
+  font-size: 12px;
+}
+
+.ig-newsletter input:focus {
+  border-color: var(--ig-green);
+}
+
+.ig-newsletter button {
+  padding: 15px 25px;
+  border: none;
+  background: var(--ig-green);
+  color: white;
+  cursor: pointer;
+  font-size: 11px;
+  transition: 0.3s ease;
+}
+
+.ig-newsletter button:hover {
+  background: var(--ig-green-light);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+  .ig-hero {
+    gap: 30px;
+  }
+
+  .ig-occasion-grid,
+  .ig-benefits {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ig-product-image {
+    height: 270px;
+  }
+
+  .ig-new-arrivals {
+    gap: 35px;
+    padding: 80px 7%;
+  }
+}
+
+@media (max-width: 700px) {
+  .ig-section {
+    padding: 70px 6%;
+  }
+
+  .ig-hero {
+    grid-template-columns: 1fr;
+    padding: 60px 7%;
+    gap: 35px;
+  }
+
+  .ig-hero-image {
+    height: 350px;
+  }
+
+  .ig-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .ig-product-image {
+    height: 230px;
+  }
+
+  .ig-product-info {
+    padding: 15px 12px;
+  }
+
+  .ig-product-info h3 {
+    font-size: 17px;
+  }
+
+  .ig-new-arrivals {
+    grid-template-columns: 1fr;
+    padding: 70px 7%;
+  }
+
+  .ig-new-arrivals img {
+    height: 300px;
+  }
+
+  .ig-custom-section {
+    min-height: 350px;
+  }
+}
+
+@media (max-width: 420px) {
+  .ig-occasion-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .ig-occasion-card {
+    min-height: 170px;
+  }
+
+  .ig-product-image {
+    height: 180px;
+  }
+
+  .ig-product-info h3 {
+    font-size: 15px;
+  }
+
+  .ig-price {
+    font-size: 13px;
+  }
+
+  .ig-newsletter form {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .ig-newsletter button {
+    padding: 15px;
+  }
+}

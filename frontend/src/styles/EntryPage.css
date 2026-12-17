@@ -1,0 +1,759 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+
+/* ==============================
+   1. GLOBAL STYLES
+============================== */
+
+:root {
+  --cream: #faf8f2;
+  --forest: #304b37;
+  --terracotta: #b97862;
+  --text: #303a30;
+  --muted: #929187;
+  --line: #e9e4d9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+}
+
+/* ==============================
+   2. MAIN ENTRY PAGE
+============================== */
+
+.entry-page {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  grid-template-rows: minmax(100vh, auto);
+  align-items: stretch;
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+  overflow: visible;
+  background: var(--cream);
+}
+
+/* ==============================
+   3. LEFT SECTION
+============================== */
+
+.entry-left {
+  min-width: 0;
+  min-height: 100vh;
+  height: auto;
+  padding: 24px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: visible;
+}
+
+/* ==============================
+   4. BRAND LOGO
+============================== */
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  width: fit-content;
+  color: var(--forest);
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+}
+
+.brand-flower {
+  color: var(--terracotta);
+  font-size: 32px;
+}
+
+/* ==============================
+   5. AUTHENTICATION CONTAINER
+============================== */
+
+.auth-container {
+  width: 100%;
+  max-width: 410px;
+  margin: 25px auto;
+}
+
+/* ==============================
+   6. WELCOME HEADING
+============================== */
+
+.welcome-text {
+  margin-bottom: 20px;
+}
+
+.welcome-label {
+  color: var(--terracotta);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.welcome-text h1 {
+  margin-top: 10px;
+  color: var(--forest);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 3.2vw, 45px);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.welcome-text h1 span {
+  color: var(--terracotta);
+}
+
+.welcome-text p {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* ==============================
+   7. LOGIN / SIGNUP TABS
+============================== */
+
+.auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 17px;
+}
+
+.auth-tabs button {
+  position: relative;
+  padding: 11px 8px;
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+.auth-tabs button.active {
+  color: var(--forest);
+  font-weight: 700;
+}
+
+.auth-tabs button.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: var(--terracotta);
+}
+
+/* ==============================
+   8. FORM
+============================== */
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  height: 43px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  outline: none;
+  background: #fffefa;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 12px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-group input::placeholder {
+  color: #b5b2a9;
+}
+
+.form-group input:focus {
+  border-color: var(--forest);
+  box-shadow: 0 0 0 3px rgba(48, 75, 55, 0.06);
+}
+
+/* ==============================
+   9. PASSWORD FIELD
+============================== */
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 65px;
+}
+
+.password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: var(--terracotta);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ==============================
+   10. FORGOT PASSWORD
+============================== */
+
+.forgot-link {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -4px;
+}
+
+.forgot-link a {
+  color: var(--terracotta);
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.forgot-link a:hover {
+  text-decoration: underline;
+}
+
+/* ==============================
+   11. SUBMIT BUTTON
+============================== */
+
+.auth-submit {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 3px;
+  border: none;
+  border-radius: 5px;
+  background: var(--forest);
+  color: white;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.auth-submit:hover {
+  background: #496b50;
+  transform: translateY(-1px);
+}
+
+.auth-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ==============================
+   12. FORM MESSAGE
+============================== */
+
+.form-message {
+  color: var(--terracotta);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ==============================
+   13. OR DIVIDER
+============================== */
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  width: 100%;
+  margin: 16px 0;
+  color: #aaa79e;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.auth-divider span {
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* ==============================
+   14. GOOGLE LOGIN
+============================== */
+
+.google-login {
+  width: 100%;
+  min-height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: transparent;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.google-login:hover {
+  background: #fffefa;
+}
+
+.google-letter {
+  color: #4285f4;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* ==============================
+   15. ADMIN LOGIN OPTION
+============================== */
+
+.admin-login-option {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.admin-login-option button {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--forest);
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+.admin-login-option button:hover {
+  color: var(--terracotta);
+  text-decoration: underline;
+}
+
+/* ==============================
+   16. BOTTOM NOTE
+============================== */
+
+.bottom-note {
+  color: #aaa79e;
+  font-size: 10px;
+  text-align: center;
+  padding-top: 15px;
+}
+
+/* ==============================
+   17. RIGHT IMAGE SECTION
+============================== */
+
+.entry-right {
+  position: relative;
+  min-width: 0;
+  min-height: 100vh;
+  height: 100%;
+  align-self: stretch;
+  overflow: hidden;
+  background: #e8e3d9;
+}
+
+.entry-bouquet {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center center;
+  animation: imageFade 1.2s ease;
+}
+
+@keyframes imageFade {
+  from {
+    opacity: 0;
+    transform: scale(1.025);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ==============================
+   18. ADMIN LOGIN POPUP
+============================== */
+
+.admin-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(24, 35, 26, 0.62);
+  backdrop-filter: blur(5px);
+  animation: modalOverlayFade 0.25s ease;
+}
+
+.admin-modal {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  padding: 38px 35px 30px;
+  border: 1px solid rgba(185, 120, 98, 0.2);
+  border-radius: 12px;
+  background: var(--cream);
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.22);
+  animation: adminModalAppear 0.3s ease;
+}
+
+.admin-modal-close {
+  position: absolute;
+  top: 13px;
+  right: 17px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 27px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.admin-modal-close:hover {
+  background: #eee9df;
+  color: var(--terracotta);
+}
+
+.admin-modal-close:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.admin-modal-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  background: #eee9df;
+  color: var(--terracotta);
+  font-size: 27px;
+}
+
+.admin-modal-label {
+  display: block;
+  color: var(--terracotta);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-align: center;
+}
+
+.admin-modal h2 {
+  margin-top: 9px;
+  color: var(--forest);
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.admin-modal h2 span {
+  color: var(--terracotta);
+}
+
+.admin-modal-description {
+  max-width: 290px;
+  margin: 10px auto 25px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+.admin-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.admin-login-form .form-group input {
+  height: 46px;
+}
+
+.admin-form-message {
+  padding: 10px 12px;
+  border: 1px solid rgba(185, 120, 98, 0.25);
+  border-radius: 5px;
+  background: rgba(185, 120, 98, 0.08);
+  color: #a14f3b;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.admin-submit-button {
+  width: 100%;
+  min-height: 47px;
+  margin-top: 3px;
+  border: none;
+  border-radius: 5px;
+  background: var(--forest);
+  color: white;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.admin-submit-button:hover {
+  background: #496b50;
+  transform: translateY(-1px);
+}
+
+.admin-submit-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.admin-modal-footer {
+  margin-top: 22px;
+  color: #aaa79e;
+  font-size: 10px;
+  text-align: center;
+  letter-spacing: 0.3px;
+}
+
+@keyframes modalOverlayFade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes adminModalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ==============================
+   19. SMALL DESKTOP SCREENS
+============================== */
+
+@media (max-height: 700px) and (min-width: 651px) {
+  .entry-left {
+    padding-top: 15px;
+    padding-bottom: 15px;
+  }
+
+  .brand-logo {
+    font-size: 20px;
+  }
+
+  .brand-flower {
+    font-size: 26px;
+  }
+
+  .auth-container {
+    max-width: 390px;
+    margin: 15px auto;
+  }
+
+  .welcome-text {
+    margin-bottom: 12px;
+  }
+
+  .welcome-text h1 {
+    font-size: 34px;
+  }
+
+  .welcome-text p {
+    margin-top: 6px;
+  }
+
+  .auth-tabs {
+    margin-bottom: 12px;
+  }
+
+  .auth-form {
+    gap: 8px;
+  }
+
+  .form-group input {
+    height: 38px;
+  }
+
+  .auth-submit {
+    min-height: 40px;
+  }
+
+  .auth-divider {
+    margin: 12px 0;
+  }
+
+  .google-login {
+    min-height: 39px;
+  }
+
+  .admin-login-option {
+    margin-top: 12px;
+  }
+}
+
+/* ==============================
+   20. TABLET AND MOBILE
+============================== */
+
+@media (max-width: 650px) {
+  .entry-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    height: auto;
+    overflow: visible;
+  }
+
+  .entry-left {
+    width: 100%;
+    min-height: 100vh;
+    height: auto;
+    padding: 25px 24px;
+    overflow: visible;
+  }
+
+  .entry-right {
+    display: none;
+  }
+
+  .brand-logo {
+    font-size: 21px;
+  }
+
+  .auth-container {
+    width: 100%;
+    max-width: 430px;
+    margin: 35px auto;
+  }
+
+  .welcome-text h1 {
+    font-size: 39px;
+  }
+
+  .bottom-note {
+    padding-top: 10px;
+  }
+
+  .admin-modal {
+    max-width: 410px;
+    padding: 35px 25px 27px;
+  }
+}
+
+/* ==============================
+   21. VERY SMALL MOBILE
+============================== */
+
+@media (max-width: 380px) {
+  .entry-left {
+    padding: 22px 18px;
+  }
+
+  .welcome-text h1 {
+    font-size: 34px;
+  }
+
+  .auth-container {
+    margin: 25px auto;
+  }
+
+  .admin-modal {
+    padding: 34px 20px 25px;
+  }
+
+  .admin-modal h2 {
+    font-size: 30px;
+  }
+}
